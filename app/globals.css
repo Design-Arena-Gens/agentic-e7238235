@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(255, 57, 152, 0.2), transparent 40%),
+    radial-gradient(circle at bottom, rgba(0, 240, 255, 0.15), transparent 40%), #06010f;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.glass-panel {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl;
+}
+
+.neon-border {
+  border-image: linear-gradient(120deg, #ff3998, #00f0ff, #f7ff00) 1;
+  border-width: 1px;
+  border-style: solid;
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, #ff3998, #00f0ff, #f7ff00);
+  -webkit-background-clip: text;
+  color: transparent;
+}
